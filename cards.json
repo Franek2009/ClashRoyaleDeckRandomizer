@@ -968,6 +968,16 @@
       "rarity": "rare"
     },
     {
+      "name": "Barbarian King",
+      "id": 26000108,
+      "maxLevel": 6,
+      "elixirCost": 7,
+      "iconUrls": {
+        "medium": "https://api-assets.clashroyale.com/cards/300/y_9ptoQP31ba01_EDFvXb7k9OotwUAhZRAkMbj2zmHk.png"
+      },
+      "rarity": "champion"
+    },
+    {
       "name": "Cannon",
       "id": 27000000,
       "maxLevel": 16,
